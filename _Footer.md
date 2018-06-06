@@ -1,0 +1,1 @@
+laraCharity is a project spearheaded by Charitable Humans, a 501(c)(3) tax-exempt nonprofit organization. 
