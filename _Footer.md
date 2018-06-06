@@ -1,1 +1,1 @@
-laraCharity is a project spearheaded by Charitable Humans, a 501(c)(3) tax-exempt nonprofit organization. 
+laraCharity is an open-source project of Charitable Humans, a progressive 501(c)(3) tax-exempt nonprofit organization, developed by a small team of volunteers who are dedicated to the continual development and expansion of laraCharity as a toolset for change. Your help and donations are much appreciated. 
